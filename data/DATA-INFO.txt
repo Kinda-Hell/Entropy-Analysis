@@ -1,0 +1,3 @@
+Data
+The password dataset used in this research is the “rockyou.txt” list, originally derived from the 2009 RockYou data breach. The copy used for analysis was obtained from the GitHub repository josuamarcelc/common-password-list (https://github.com/josuamarcelc/common-password-list
+). The file contains a large collection of common passwords used for security research and password-strength analysis.
